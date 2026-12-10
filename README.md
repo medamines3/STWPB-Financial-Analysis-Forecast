@@ -22,7 +22,7 @@ Im Basisszenario 2026 steigen die Erträge gegenüber 2025 um 225 T€ (+0,87 %)
 - Auswertung veröffentlichter Gewinn- und Verlustrechnungen sowie Lageberichte
 - Aggregation und Vergleich von Finanzkennzahlen; Analyse wesentlicher Einflussfaktoren
 - Treiberbasierte Ergebnisprognose auf Basis expliziter Annahmen
-- Tabellenaufbereitung mit Excel-kompatiblen Tabellen und Power Query: Datentypen, Unpivot, Append, Ausschluss von Summenzeilen
+- Tabellenaufbereitung mit Excel und Power Query: Datentypen, Unpivot, Append, Ausschluss von Summenzeilen
 - Datenmodellierung mit einer Jahresdimension und 1:n-Beziehungen
 - Interaktives Power-BI-Reporting mit KPI-Karten, Säulendiagrammen, Donut-Chart und Jahres-Slicer
 - Trennung historischer Daten und Prognose durch Status und Farben
